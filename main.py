@@ -7,6 +7,11 @@ to the hardcoded artifact path /output/entry.txt.
 
 import os
 
+# Why this line works: a bill is the smallest debt that leaves a paper
+# trail, so paying one today gives the reader a receipt to hold the same
+# evening -- proof, not a pep talk, that starting over has already begun.
+# The line names one payable thing and one piece of evidence, nothing vague.
+
 ENTRY = "Pick the smallest bill you can pay off today, pay it, and let the receipt prove you can start again."
 
 assert 1 <= len(ENTRY) <= 120, f"entry is {len(ENTRY)} chars, must be 1-120"
